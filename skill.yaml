@@ -1,5 +1,5 @@
 name: "muse_couple_space"
 title: "Muse 情侣空间"
-description: "为 Muse 新建或关联一个伴侣角色，搭建总览、角色、相册、衣橱、声音、场景、故事、备份八个联动模块，统一数据、跨模块自动同步，并自动配置 Fish Audio 免费语音（全文加语音）。"
+description: "为 Muse 新建或关联一个伴侣角色：一个整合空间内含总览、角色、相册、衣橱、声音、场景、故事、备份八个模块，统一数据免同步、跨模块即时联动，手机 5 tab 与 PC 左侧导航双端适配，并自动配置 Fish Audio 免费语音（全文加语音）。"
 category: "Work and knowledge"
 include_in_prompt: true
